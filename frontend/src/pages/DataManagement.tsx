@@ -51,7 +51,7 @@ export function DataManagement() {
             <StatCard label="Rounds" value={status.rounds.toLocaleString()} accent="gold" />
             <StatCard label="Players" value={status.players} />
             <StatCard label="Player Stats" value={status.player_round_stats.toLocaleString()} accent="green" />
-            <StatCard label="Ability Events" value={status.ability_events.toLocaleString()} accent="violet" />
+            <StatCard label="Ability Events" value={status.ability_events.toLocaleString()} />
           </div>
         </div>
       )}
